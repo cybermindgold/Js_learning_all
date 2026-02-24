@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>08-Exercise</title>
+</head>
+<body>
+    <script>
+    let product1={
+        name: 'basketball',
+        price: 2095
+    };
+    console.log(product1);
+    product1.price+=500;
+    console.log(product1);
+    product1['delivery-time']='3 days';
+    console.log(product1);
+    product2={
+        name: 'foootball',
+        price:3000,
+        'delivery-time': '4 days'
+    };
+    console.log(product2);
+
+    function comparePrice(product1,product2){
+        if(product1.price>product2.price){
+            console.log('product2 is less expensive')
+        }
+        else if(product2.price>product1.price){
+            console.log('product1 is less expensive')
+        }
+        else{
+            console.log('none');
+        }
+    };
+    function isSameProduct(product1,product2){
+        if(product1===product2) {return true}
+        else{ return false};
+    }
+    product3={
+        name: 'rice',
+        price: 5
+    };
+    product5=product3;
+    product4={
+        name: 'rice',
+        price: 5
+    };
+    console.log(isSameProduct(product3,product4));
+    console.log(isSameProduct(product3,product5));
+    comparePrice(product1,product2);
+    console.log(product3.name.toLowerCase());
+    console.log(product1.name.repeat(5));
+    </script>
+</body>
+</html>

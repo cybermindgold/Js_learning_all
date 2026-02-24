@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>09-Exo</title>
+</head>
+<body>
+   <button>9a</button>
+   <button class="9b">9b</button>
+   <p></p>
+   <button
+   onclick="chose('heads')">heads</button>
+   <button
+   onclick="chose('tails')">tails</button>
+   <p class="choice"></p>
+   <input class="name-input" 
+   onkeydown="
+   if(event.key==='Enter'){
+    chose2();
+   }"
+   type="text" placeholder="Enter your name">
+   <button type="submit"
+   onclick="
+   const name=document.querySelector('input');
+   let result=name.value;
+   document.querySelector('.print').innerHTML=`Your name is: ${result}`;
+   ">Submit</button>
+   <p class="print"></p>
+   <script>
+    console.log(document.querySelector('button'));
+    document.querySelector('.9b').innerHTML='9b done';
+
+    function chose2(){
+        const real=document.querySelector('.name-input');
+        document.querySelector('.print').innerHTML=`Your name is: ${real.value}`;
+    }
+    function chose(value){
+        document.querySelector('.choice').innerHTML=`You chose: ${value}`
+    }
+   </script> 
+</body>
+</html>

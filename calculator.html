@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="scripts/calculator.js"></script>
+    <link rel="stylesheet" href="styles/calculator.css">
+</head>
+<body>
+   <h3>Calculator</h3> 
+   <p class="recap"></p>
+   <p>
+        <button class="btn" onclick="
+        updateCalculation('1')">1</button> 
+        <button class="btn" onclick=" 
+        updateCalculation('2')">2</button>
+        <button class="btn" onclick="
+        updateCalculation('3')">3</button>
+        <button class="btn" id="operation" onclick="
+        updateCalculation('+')">+</button>
+    </p>
+    <p>
+        <button  class="btn" onclick=" 
+        updateCalculation('4')">4</button>
+        <button  class="btn" onclick=" 
+        updateCalculation('5')">5</button>
+        <button  class="btn" onclick=" 
+        updateCalculation('6')">6</button>
+        <button  class="btn" id="operation" onclick=" 
+        updateCalculation('-')">-</button>
+    </p>
+    <p>
+        <button  class="btn" onclick=" 
+        updateCalculation('7')">7</button>
+        <button  class="btn" onclick=" 
+        updateCalculation('8')">8</button>
+        <button  class="btn" onclick=" 
+        updateCalculation('9')">9</button>
+        <button  class="btn" id="operation" onclick=" 
+        updateCalculation('*')">*</button>
+    </p>
+    <p>
+        <button  class="btn" onclick=" 
+        updateCalculation('0')">0</button>
+        <button  class="btn" onclick=" 
+        updateCalculation('.')">.</button>
+        <button class="btn" 
+        onclick="
+        calcul=eval(calcul);
+        console.log(`${calcul}`);
+        display();">=</button>
+        <button class="btn" id="operation" onclick=" 
+        updateCalculation('/');">/</button>
+   </p>
+   <p>
+        <button class="btn" id="clear" onclick="
+        display();
+        calcul='';
+        console.log('Calculator reset');
+        localStorage.setItem('calcul',calcul);
+        ">Clear</button>
+   </p>
+</body>
+</html>

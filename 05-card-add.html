@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card quantity</title>
+</head>
+<body>
+    <button onclick="console.log(`Card quantity: ${cardQuant}`);" type="button">Show Quantity</button>
+    <button onclick="
+        cardQuant++;
+        console.log(`Card quantity: ${cardQuant}`);" type="button">Add to card</button>
+    <button onclick="
+        cardQuant+=2;
+        console.log(`Card quantity: ${cardQuant}`);" type="button">+2</button>
+    <button onclick="
+        cardQuant+=3;
+        console.log(`Card quantity: ${cardQuant}`);"type="button">+3</button>
+    <button onclick="
+        cardQuant=0;
+        console.log(`Card quantity was reset \nCard quantity: ${cardQuant}`);"type="button">Restart Cart</button>
+    <script>
+        let cardQuant=0;
+    </script>
+</body>
+</html>
